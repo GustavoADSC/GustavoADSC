@@ -3,7 +3,7 @@
 <h3 align="center">🎓 Estudante de Engenharia de Software | PUC Campinas</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=000000&size=28&center=true&vCenter=true&width=600&lines=Bem-vindo+ao+meu+GitHub!;Estudante+de+Engenharia+de+Software;Sempre+aprendendo+novas+tecnologias;Construindo+projetos+e+ideias" />
+  <img src="https://readme-typing-svg.herokuapp.com/?color=2F80ED&size=28&center=true&vCenter=true&width=600&lines=Bem-vindo+ao+meu+GitHub!;Estudante+de+Engenharia+de+Software;Sempre+aprendendo+novas+tecnologias;Construindo+projetos+e+ideias" />
 </p>
 
 ---
@@ -27,30 +27,12 @@
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=GustavoADSC&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoADSC&layout=compact&langs_count=7&theme=tokyonight"/>
-
-</p>
-
----
-
 ## 🔥 Sequência de contribuições
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=GustavoADSC&theme=tokyonight&hide_border=true" />
 </p>
 
----
-
-## 🐍 Snake comendo minhas contribuições
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/GustavoADSC/GustavoADSC/output/github-contribution-grid-snake.svg"/>
-</p>
 
 ---
 
