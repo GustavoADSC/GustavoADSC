@@ -3,7 +3,7 @@
 <h3 align="center">🎓 Estudante de Engenharia de Software | PUC Campinas</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=#00000&size=28&center=true&vCenter=true&width=600&lines=Bem-vindo+ao+meu+GitHub!;Estudante+de+Engenharia+de+Software;Sempre+aprendendo+novas+tecnologias;Construindo+projetos+e+ideias" />
+  <img src="https://readme-typing-svg.herokuapp.com/?color=000000&size=28&center=true&vCenter=true&width=600&lines=Bem-vindo+ao+meu+GitHub!;Estudante+de+Engenharia+de+Software;Sempre+aprendendo+novas+tecnologias;Construindo+projetos+e+ideias" />
 </p>
 
 ---
