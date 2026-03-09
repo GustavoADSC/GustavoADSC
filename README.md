@@ -21,7 +21,7 @@
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=dart,node,python,js,html,css,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=dart,python,js,html,css,git,github,vscode" />
 
 </p>
 
